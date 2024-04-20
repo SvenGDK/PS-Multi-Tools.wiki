@@ -1,4 +1,4 @@
-# Available Tools
+# PS1 Tools
 
 ## Merge .bin files of a game
 1. Click on Tools -> Merge .bin files on the top menu
