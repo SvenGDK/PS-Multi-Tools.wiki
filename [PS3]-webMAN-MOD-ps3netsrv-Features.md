@@ -10,7 +10,7 @@ To enable scanning of remote games, it's required to configure webMAN MOD with t
 
 # Sharing A Single Folder
 
-- Sharing a single folder will require one of the webMAN MOD supported folders like GAMES, PS3ISO, ... folders to be present inside the folder that you will select.
+- Sharing a single folder will require one of the webMAN MOD supported content folders like GAMES, PS3ISO, ... to be present inside the folder that you will select.
 - Selecting "G:\ " requires at least "G:\PS3ISO" for example.
 
 1. Select webMAN MOD -> PS3NetSrv Utilities -> Share a single folder
