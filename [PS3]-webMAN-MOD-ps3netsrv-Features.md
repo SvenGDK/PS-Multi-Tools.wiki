@@ -4,6 +4,8 @@ To enable scanning of remote games, it's required to configure webMAN MOD with t
 
 ![](https://private-user-images.githubusercontent.com/974897/304535848-03eac0dc-94eb-4aab-9104-a8410c85cd8b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTM2NDMxMjAsIm5iZiI6MTcxMzY0MjgyMCwicGF0aCI6Ii85NzQ4OTcvMzA0NTM1ODQ4LTAzZWFjMGRjLTk0ZWItNGFhYi05MTA0LWE4NDEwYzg1Y2Q4Yi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNDIwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDQyMFQxOTUzNDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zMzcwMzE2ZGUyZmNiZTdmZmNmNGY5YzdmMzIzMDAyZTdkYzg3OGIwMzRiM2VjNWM0ZDhmNmM0YzU0ZGZlNzFiJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.9ObGP0s8_QkWYIEdL2Qm7AGv8JLkGCtwwr2iWVPl4o8)
 
+Source: https://github.com/aldostools/webMAN-MOD/wiki/~-PS3-NET-Server#webman-mod-settings
+
 ***
 ⚠️ NOTE: ps3netsrv must be running before start webMAN MOD. If ps3netsrv times out during the content scanning, the scan option for that remote server will be auto-disabled until the next reboot.
 ***
