@@ -1,7 +1,7 @@
 # Backup Manager
 
 ## Overview
-<img width="1004" alt="ps1lib" src="https://github.com/SvenGDK/PS-Multi-Tools/assets/84620/010a8d34-3e40-41d6-8915-113214634748">
+<img width="1004" alt="ps2lib" src="https://github.com/SvenGDK/PS-Multi-Tools/assets/84620/7a729efe-ca91-4268-8b38-7ae38b9448b8">
 
 1. Top Menu Bar
 2. Loaded game backups (with right-click context menu)
