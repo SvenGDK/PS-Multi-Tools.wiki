@@ -11,14 +11,13 @@
 ## Load local game & app backups
 `Windows`
 1. Click on Library -> "Load folder with games and apps" on the top menu
-2. Select a folder containing your game/app backups.
+2. Select a folder containing your game/app backups. (backup folders with PARAM.JSON & .pkg format are supported)
 
 `macOS`
 1. Click on Library -> "Load backup folder"
 2. Select a folder containing your game/app backups.
 
 **Note:** Game or App backups must contain a /sce_sys/param.json file.</br>
-**Note 2:** .pkg files are also supported on Windows.
 
 ## Game / App Library Context Menu Options :
 `Windows / macOS`
