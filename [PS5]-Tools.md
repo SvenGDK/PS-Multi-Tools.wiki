@@ -1,5 +1,3 @@
-# PS5 Tools
-
 ## Payload & Mast1c0re PS2 Game Sender
 ### Payload Sender
 `Windows / macOS`
