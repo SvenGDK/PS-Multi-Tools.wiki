@@ -1,4 +1,4 @@
-# Backup Manager
+# PS2 Backup Manager
 
 ## Overview
 <img width="1004" alt="ps2lib" src="https://github.com/SvenGDK/PS-Multi-Tools/assets/84620/7a729efe-ca91-4268-8b38-7ae38b9448b8">
@@ -9,7 +9,7 @@
 
 ## Load game backups
 1. Click on Library -> "Load a new folder" on the top menu
-2. Select a folder containing your game backups (.iso/.cso format)
+2. Select a folder containing your game backups (.iso & .cso format are supported)
 
 ## Copy game backups
 1. Right-click on a game and select 'Copy to'
