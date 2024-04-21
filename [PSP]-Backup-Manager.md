@@ -1,5 +1,3 @@
-# PSP Backup Manager
-
 ## Overview
 <img width="854" alt="psplib" src="https://github.com/SvenGDK/PS-Multi-Tools/assets/84620/6887b39e-11c8-46fc-a1bf-f014e7a2d945">
 
