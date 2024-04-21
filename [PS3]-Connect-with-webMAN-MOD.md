@@ -1,6 +1,6 @@
 # How to connect with webMAN MOD
 
-1. Install the [lastest webMAN MOD](https://github.com/aldostools/webMAN-MOD) on your PS3
+1. Install the [latest webMAN MOD](https://github.com/aldostools/webMAN-MOD) on your PS3
 2. Obtain your PS3 IP address
 3. Open the **"PS3 Game Library"** in PS Multi Tools
 4. Set the PS3 IP address with PORT in the **"Settings"** (x.x.x.x:21 - use Port 21 as default, this also enables FTP access)
