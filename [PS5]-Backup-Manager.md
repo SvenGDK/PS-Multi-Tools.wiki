@@ -1,5 +1,13 @@
 # PS5 Backup Manager
 
+## Overview
+<img width="1004" alt="ps5lib" src="https://github.com/SvenGDK/PS-Multi-Tools/assets/84620/4496b964-c72a-4e13-b3bf-c6c0f203eb09">
+
+1. Top Menu Bar
+2. Tabs to switch between games/apps/patches
+3. Loaded game backups (with right-click context menu)
+4. Selected game properties and information
+
 ## Load local game & app backups
 `Windows`
 1. Click on Library -> "Load folder with games and apps" on the top menu
