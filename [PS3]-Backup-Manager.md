@@ -10,7 +10,7 @@
 
 ## Load local game backups
 1. Click on Library -> "Load a local backup folder" on the top menu
-2. Select a folder containing your backups. (Backup folders with PARAM.SFO, .iso or .pkg format)
+2. Select a folder containing your backups. (backup folders with PARAM.SFO, .iso & .pkg format are supported)
 
 ## Load installed games from PS3 HDD
 **- This requires the latest webMAN MOD running on your PS3**
