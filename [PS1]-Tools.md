@@ -1,5 +1,3 @@
-# PS1 Tools
-
 ## Merge .bin files of a game
 1. Click on Tools -> Merge .bin files on the top menu
 2. Browse the .cue file of the game that you want to merge
