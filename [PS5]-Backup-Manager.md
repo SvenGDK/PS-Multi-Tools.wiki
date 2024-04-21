@@ -1,5 +1,3 @@
-# PS5 Backup Manager
-
 ## Overview
 <img width="1004" alt="ps5lib" src="https://github.com/SvenGDK/PS-Multi-Tools/assets/84620/4496b964-c72a-4e13-b3bf-c6c0f203eb09">
 
