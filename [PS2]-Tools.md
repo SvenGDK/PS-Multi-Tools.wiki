@@ -1,5 +1,3 @@
-# PS2 Tools
-
 #### Send games to the mast1c0re Network Game Loader
 1. Right-click on a game inside the library and select 'Send to PS4-5'.
 2. On the next window (Payload Sender) enter your PS5 IP
