@@ -33,7 +33,7 @@
 - Patch ISO -> Opens the PS3 ISO tools and allows patching the ISO
 - Split ISO -> Opens the PS3 ISO tools and allows splitting the ISO
 
-## PS3 ISO Games Context Menu Options (Remote/webMAN MOD ISOs)
+## Remote/webMAN MOD Games Context Menu Options
 - Mount selected game -> Mounts the selected game ISO on the PS3
 - Mount & Play selected game -> Mounts the selected game ISO and starts it on the PS3
 
