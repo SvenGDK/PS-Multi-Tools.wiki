@@ -1,0 +1,8 @@
+# PKG Browser & Downloader
+
+This feature allows like NPS to browse and download PKG files.<br>
+To use this feature simply place the .tsv files in the \Databases folder (needs to be created manually) or agree to load the latest database.
+
+To load the list of available PKG files, simply click on the middle of the list:
+
+![](https://private-user-images.githubusercontent.com/84620/324898294-5189477d-c4ff-4c61-be7f-30d46b59f23a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTM4ODcwOTYsIm5iZiI6MTcxMzg4Njc5NiwicGF0aCI6Ii84NDYyMC8zMjQ4OTgyOTQtNTE4OTQ3N2QtYzRmZi00YzYxLWJlN2YtMzBkNDZiNTlmMjNhLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDA0MjMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwNDIzVDE1Mzk1NlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU5NmQwNWM1NmU1MjQyMDQ4YWFlOGMxOWZhYWZiYWIyODQ5NTNiZjZjOTFkMjRkZDA3OWZkMmJjNjgzYjNmMTkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.sQPo7LWfLGoBlo_UdsZI3LOWYiOL8uRp0NRuN4KmZsU)
