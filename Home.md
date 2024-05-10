@@ -13,3 +13,9 @@ To ensure full functionality of PS Multi Tools it is recommended to install :
 - Visual C++ Redistributable for Visual Studio 2010 ([x86](https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x86.exe) + [x64](https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x64.exe))
 - Visual C++ Redistributable for Visual Studio 2008 ([x86](https://download.microsoft.com/download/5/D/8/5D8C65CB-C849-4025-8E95-C3966CAFD8AE/vcredist_x86.exe) + [x64](https://download.microsoft.com/download/5/D/8/5D8C65CB-C849-4025-8E95-C3966CAFD8AE/vcredist_x64.exe))
 
+## Additional Drivers
+
+Specific tools also need following drivers installed:
+- PSX Games/Homebrew Installer: [NBD + Dokan driver](https://github.com/SvenGDK/PSX-XMB-Manager/releases/download/v2.2.1/NBD.0.5.0-15.+.Dokan.Driver.0x190.7z)
+- PS4 PPPwner: [Npcap](https://npcap.com/dist/npcap-1.79.exe)
+
