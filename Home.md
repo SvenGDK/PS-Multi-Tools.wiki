@@ -5,7 +5,7 @@ Select a page on the right for information & guidance.
 
 ## Requirements
 
-To ensure full functionality of PS Multi Tools it is recommended to install :
+To ensure full functionality of each tool PS Multi Tools it is recommended to install :
 - .NET Framework 3.5
 - Visual C++ Redistributable for Visual Studio 2015-2022 ([x86](https://aka.ms/vs/17/release/vc_redist.x86.exe) + [x64](https://aka.ms/vs/17/release/vc_redist.x64.exe))
 - Visual C++ Redistributable for Visual Studio 2013 ([x86](https://aka.ms/highdpimfc2013x86enu) + [x64](https://aka.ms/highdpimfc2013x64enu))
@@ -15,7 +15,7 @@ To ensure full functionality of PS Multi Tools it is recommended to install :
 
 ## Additional Drivers
 
-Specific tools also need following drivers installed:
+Some specific tools also need following drivers installed:
 - PSX Games/Homebrew Installer: [NBD + Dokan driver](https://github.com/SvenGDK/PSX-XMB-Manager/releases/download/v2.2.1/NBD.0.5.0-15.+.Dokan.Driver.0x190.7z)
 - PS4 PPPwner: [Npcap](https://npcap.com/dist/npcap-1.79.exe)
 
