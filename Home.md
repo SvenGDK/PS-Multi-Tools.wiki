@@ -4,7 +4,7 @@ This PS Multi Tools Wiki is still under construction.<br>
 Select a page on the right for information & guidance.
 
 ## Requirements
-To ensure full functionality of each tool PS Multi Tools it is recommended to install :
+To ensure full functionality of each tool included in PS Multi Tools it is recommended to install :
 - .NET Framework 3.5
 - Visual C++ Redistributable for Visual Studio 2015-2022 ([x86](https://aka.ms/vs/17/release/vc_redist.x86.exe) + [x64](https://aka.ms/vs/17/release/vc_redist.x64.exe))
 - Visual C++ Redistributable for Visual Studio 2013 ([x86](https://aka.ms/highdpimfc2013x86enu) + [x64](https://aka.ms/highdpimfc2013x64enu))
