@@ -5,7 +5,7 @@ Select a page on the right for information & guidance.
 
 ## Requirements
 To ensure full functionality of each tool included in PS Multi Tools it is recommended to install :
-- .NET Framework 3.5
+- .NET Desktop Runtime 9 ([x86](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-9.0.3-windows-x86-installer) or [x64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-9.0.3-windows-x64-installer))
 - Visual C++ Redistributable for Visual Studio 2015-2022 ([x86](https://aka.ms/vs/17/release/vc_redist.x86.exe) + [x64](https://aka.ms/vs/17/release/vc_redist.x64.exe))
 - Visual C++ Redistributable for Visual Studio 2013 ([x86](https://aka.ms/highdpimfc2013x86enu) + [x64](https://aka.ms/highdpimfc2013x64enu))
 - Visual C++ Redistributable for Visual Studio 2012 ([x86](https://download.microsoft.com/download/1/6/B/16B06F60-3B20-4FF2-B699-5E9B7962F9AE/VSU_4/vcredist_x86.exe) + [x64](https://download.microsoft.com/download/1/6/B/16B06F60-3B20-4FF2-B699-5E9B7962F9AE/VSU_4/vcredist_x64.exe))
