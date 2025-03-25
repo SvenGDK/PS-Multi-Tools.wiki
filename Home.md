@@ -14,8 +14,8 @@ To ensure full functionality of each tool included in PS Multi Tools it is recom
 
 ## Additional Drivers
 Some specific tools also need following drivers installed:
-- PSX Games/Homebrew Installer: [NBD + Dokan driver](https://github.com/SvenGDK/PSX-XMB-Manager/releases/download/v2.2.1/NBD.0.5.0-15.+.Dokan.Driver.0x190.7z)
-- PS4 PPPwner: [Npcap](https://npcap.com/dist/npcap-1.79.exe)
+- PSX Games/Homebrew Installer: [NBD + Dokan Driver](https://github.com/SvenGDK/PSX-XMB-Manager/wiki/Required-Drivers)
+- PS4 PPPwner: [Npcap](https://npcap.com/dist/npcap-1.81.exe)
 
 ## Additional Runtimes
 When running emulators you should always keep your graphics driver up-to-date and install the 
