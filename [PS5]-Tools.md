@@ -136,7 +136,7 @@ The AT9 <-> WAV Converter allows you to convert .wav audio files to .at9 and vic
    - You can add the download to the queue and download it later or together with other ones
 5. All downloads will be stored in the "Downloads" folder on the same location as PS Multi Tools
 
-## Fake sign self files
+## Fake sign ELF files
 1. Click on "Tools" -> "Build / Create" -> "Fake sign SELF files" on the top menu
 2. Select a dumped game backup folder that contains the decrypted SELF files (already unpacked and replaced)
 3. Click on "Make" and wait until done
