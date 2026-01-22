@@ -1,26 +1,20 @@
 ## Payload & Mast1c0re PS2 Game Sender
 ### Payload Sender
-`Windows / macOS`
 1. Enter your PS5 IP and port that should receive the payload
-2. Select a payload in .elf or .bin format (or from the list in macOS)
-   - macOS also supports sending .jar files if jdk11 is installed via homebrew
+2. Select a payload in .elf, .bin or .js format (or from the list in macOS)
 3. Send the payload by clicking on 'Send'
 
 ### Mast1c0re PS2 Game Sender
-`Windows only`
 1. Enter your PS5 IP and port of the mast1c0re Network Game Loader
 2. Browse a PS2 game in .iso format
 3. Send the game by clicking on 'Send ISO'
 
 ## Blu Ray Disc Burner
-`Windows / macOS`
 1. Select your disc drive from the list (**Caution:** Only supports 1 disc drive connected.)
 2. Browse the .iso file to burn
 3. Click on 'Burn Disc' and wait until finished
 
 ## GP5 Creator
-`Windows only`
-
 The GP5 Creator can create a .gp5 project file that can be used to build a PS5 .pkg using the publishing tools.</br>
 The publishing tools are not included and need to be added manually at "/Tools/PS5/".</br>
 Inside the GP5 Creator you can also extract a PS5 .pkg if you know the passcode.</br>
@@ -35,7 +29,6 @@ Inside the GP5 Creator you can also extract a PS5 .pkg if you know the passcode.
 7. Click on "Add to chunk" to add the file or folder inside the .pkg
 
 ## Param / Manifest Editor
-`Windows / macOS`
 ### param.json Editor
 #### Creating and modifying new param.json file
 1. On the top menu select "File" -> "New"
@@ -58,31 +51,24 @@ Inside the GP5 Creator you can also extract a PS5 .pkg if you know the passcode.
    - https://www.psdevwiki.com/ps5/Param.json
 
 ## PKG Builder
-`Windows only`
-
 The PKG Builder only supports .gp5 project files.
 1. Browse your .gp5 project
 2. Select a save path for the new .pkg file
 3. Hit "Build PKG" and wait until the process is done
 
 ## PKG Merger
-`Windows / macOS`
-
 The PKG Merger supports PS4 & PS5 .pkg files.
 1. Select a directory that contains all .pkg files that should be merged
    - *_0.pkg, *_1.pkg, *_2.pkg, ...
 2. Click on "Merge" (Windows) / "Start Merge" (macOS) and wait until the process is done
 
 ## AT9 <-> WAV Converter
-`Windows only`
-
 The AT9 <-> WAV Converter allows you to convert .wav audio files to .at9 and vice versa.
 1. Select a .wav or .at9 file
 2. Select a bitrate and sampling rate or leave the fields empty
 3. Click on "Convert" and wait until done
 
 ## FTP Browser
-`Windows / macOS`
 1. Enter your PS5 IP & Port (**Windows:** In the Settings on the top menu IP:PORT)
 2. Click on "Connect and list content" (Windows) / "Connect" (macOS)
 
@@ -94,7 +80,6 @@ The AT9 <-> WAV Converter allows you to convert .wav audio files to .at9 and vic
 - Create a new directory -> Creates a new folder at the current path
 
 ## FTP Grabber
-`Windows / macOS`
 ### Options :
 1. **Create a full dump** (Windows) / **Create a full game dump including metadata** (macOS)
    - This option will :
@@ -133,7 +118,6 @@ The AT9 <-> WAV Converter allows you to convert .wav audio files to .at9 and vic
 6. Click on "Start Download" to start dumping and wait until done
 
 ## RCO Dumper & Extractor
-`Windows only`
 ### RCO Dumper
 1. Enter your PS5 IP & Port (**Windows:** In the Settings on the top menu IP:PORT)
 2. Select a save directory for the .rco files
@@ -144,9 +128,7 @@ The AT9 <-> WAV Converter allows you to convert .wav audio files to .at9 and vic
 2. Click on "Extract" and wait until the .rco file(s) is/are extracted
 
 ## Game Patches
-`Windows / macOS`
 ### Search & Download Game Patches
-`Windows`
 1. Click on "Downloads" -> "Patches" -> "Official game patches" on the top menu OR right-click a game in the library and select "Check for updates"
 2. Enter a game ID (like PPSA02081) and click on "Search"
 3. A new window will be opened with a list of available patches (if nothing shows up just move the window (WebView bug) or retry)
@@ -154,23 +136,7 @@ The AT9 <-> WAV Converter allows you to convert .wav audio files to .at9 and vic
    - You can add the download to the queue and download it later or together with other ones
 5. All downloads will be stored in the "Downloads" folder on the same location as PS Multi Tools
 
-`macOS`
-1. Simply do a right-click in the games library and select "Check for updates" on an empty selection or on a selected game
-2. Enter a game ID (like PPSA02081) and click on "Search"
-3. A new window will be opened with a list of available patches
-4. Select the patch you want to download and download each piece pkg of this update (if there is more than 1 piece)
-   - You can add the download to the queue and download it later or together with other ones
-5. All downloads will be stored in the default "Downloads" folder
-
 ## Fake sign self files
-`Windows / macOS`
-### make_fself
-`Windows`
 1. Click on "Tools" -> "Build / Create" -> "Fake sign SELF files" on the top menu
-2. Select a dumped game backup folder that contains the decrypted SELF files (already unpacked and replaced)
-3. Click on "Make" and wait until done
-
-`macOS`
-1. Select the "make_fSELF" tab on the top
 2. Select a dumped game backup folder that contains the decrypted SELF files (already unpacked and replaced)
 3. Click on "Make" and wait until done
